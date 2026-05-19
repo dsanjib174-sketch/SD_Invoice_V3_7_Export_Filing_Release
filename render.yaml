@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: sd-invoice-python-v23-complete
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
